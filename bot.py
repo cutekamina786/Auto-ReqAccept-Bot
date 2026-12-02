@@ -34,8 +34,8 @@ DB_URL = need('DB_URL')
 ADMINS = [int(x) for x in re.split(r"[,\s]+", need('ADMINS')) if x]   # multiple admins: "123 456"
 PORT = int(env.get('PORT', 8080))
 
-UPDATES_URL = env.get('UPDATES_URL', 'https://t.me/mkn_bots_updates')
-SUPPORT_URL = env.get('SUPPORT_URL', 'https://t.me/MKN_BOTZ_DISCUSSION_GROUP')
+UPDATES_URL = env.get('UPDATES_URL', 'https://t.me/TeamNawaab')
+SUPPORT_URL = env.get('SUPPORT_URL', 'https://t.me/NawaabContactBot')
 BROADCAST_CONCURRENCY = int(env.get('BROADCAST_CONCURRENCY', 20))
 
 START_TEXT = (
