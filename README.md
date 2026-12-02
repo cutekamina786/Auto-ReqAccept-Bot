@@ -15,6 +15,22 @@ This Is A Telegram For Automatically Accept Chat Join Request With Broadcast &am
 `ADMINS` : Your Telegram ID form @Tgraph_Multi_Bot click /id in this bot
 
 `DB_URL` : MongoDB URI For [MongoDB](https://mongodb.com)
+
+`PORT` : (Optional) Render sets this automatically, default `8080`
+
+`UPDATES_URL` / `SUPPORT_URL` : (Optional) Button links in DM
+</details>
+
+
+<details>
+<summary><b>Deploy On Render (Web Service)</b></summary>
+
+1. New + > Web Service > connect your repo
+2. Build Command: `pip install -r requirements.txt`
+3. Start Command: `python bot.py`
+4. Add env vars: `API_ID`, `API_HASH`, `BOT_TOKEN`, `ADMINS`, `DB_URL`
+5. Health check path: `/health`
+
 </details>
 
 
